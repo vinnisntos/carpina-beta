@@ -8,15 +8,18 @@ Jogo em primeira pessoa sobre carpinar um lote quase infinito. Enxada, celular, 
 
 ## Baixar
 
-**[Baixar a versão mais recente](https://github.com/vinnisntos/carpina-beta/releases)** e abrir o `Carpina-Setup`. Não precisa de senha de administrador.
+**[Baixar a versão mais recente](https://github.com/vinnisntos/carpina-beta/releases)**.
 
-O Windows vai mostrar "O Windows protegeu o computador", porque o instalador ainda não tem assinatura digital. Clique em **Mais informações** e depois em **Executar assim mesmo**.
+- **Windows:** baixe o `Carpina-Setup` e abra. Não precisa de senha de administrador.
+- **Android:** baixe o `Carpina-Android` (.apk) no celular, abra e permita instalar apps dessa fonte. Android 7 ou mais novo, 64 bits.
+
+No PC, o Windows vai mostrar "O Windows protegeu o computador", porque o instalador ainda não tem assinatura digital. Clique em **Mais informações** e depois em **Executar assim mesmo**.
 
 | | Precisa de |
 |---|---|
-| Sistema | Windows 10 ou 11, 64 bits |
+| Sistema | Windows 10 ou 11, 64 bits, ou Android 7+ (arm64) |
 | Espaço | 400 MB |
-| Vídeo | Testado numa RTX 3050. Se travar, vá em Opções > Vídeo e escolha a qualidade Baixa |
+| Vídeo | PC testado numa RTX 3050; Android testado em emulador. Se travar, vá em Opções > Vídeo e escolha a qualidade Baixa |
 
 ## Controles
 
@@ -29,7 +32,7 @@ O Windows vai mostrar "O Windows protegeu o computador", porque o instalador ain
 | Celular | Tab |
 | Trocar de enxada | 1 a 6 |
 
-Funciona com controle. As teclas podem ser trocadas em Opções > Controles.
+No celular os botões ficam na tela. Funciona com controle. As teclas podem ser trocadas em Opções > Controles.
 
 ## Achou um bug?
 
@@ -37,7 +40,7 @@ Abra uma [issue](https://github.com/vinnisntos/carpina-beta/issues/new/choose) c
 
 ## English
 
-First-person game about weeding a plot of land that never ends. Download the installer from [Releases](https://github.com/vinnisntos/carpina-beta/releases). Windows will warn that the installer is unsigned: click **More info**, then **Run anyway**. The game is available in English.
+First-person game about weeding a plot of land that never ends. Download the installer from [Releases](https://github.com/vinnisntos/carpina-beta/releases). Windows will warn that the installer is unsigned: click **More info**, then **Run anyway**. On Android, download the `.apk` and allow installing from this source. The game is available in English.
 
 ## Créditos
 
