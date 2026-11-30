@@ -63,4 +63,4 @@ A just-for-fun learning project, made to understand how Godot builds work. First
 
 ## Créditos
 
-Texturas e modelos da [Poly Haven](https://polyhaven.com) (CC0), gravações CC0 e de domínio público, fontes Lilita One e Nunito (OFL). Feito com [Godot](https://godotengine.org).
+Texturas e modelos da [Poly Haven](https://polyhaven.com) (CC0), gravações CC0 e de domínio público, trator de Work With Sounds / Museum of Municipal Engineering ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0)) e rosnados de Faragó et al., PLoS ONE 2010 ([CC BY 2.5](https://creativecommons.org/licenses/by/2.5)), editados, fontes Lilita One e Nunito (OFL). Feito com [Godot](https://godotengine.org).
